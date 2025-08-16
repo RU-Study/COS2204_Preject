@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+  <title>รายชื่อเมนู | ระบบจัดการร้านค้า</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.11/dist/full.min.css">
+  <link rel="stylesheet" href="./css/main.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <div id="navbar"></div>
+  
+  <div class="container 2xl mx-auto p-4 md:p-8 lg:p-14 flex flex-col gap-8 hidden" id="body">
+    <div class="text-3xl text-blue-400">สรุปข้อมูลการขาย</div>
+    <div class="text-2xl text-blue-300" id="month"></div>
+
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-4">
+
+      <div class="p-8 bg-base-300 rounded-xl">
+        <div class="text-xl text-blue-500">ยอดขายรวม</div>
+        <div class="my-10 text-6xl text-center text-blue-300" id="totalIncome"></div>
+      </div>
+
+      <div class="p-8 bg-base-300 rounded-xl">
+        <div class="text-xl text-blue-500">จำนวนออเดอร์</div>
+        <div class="my-10 text-6xl text-center text-blue-300" id="totalOrder"></div>
+      </div>
+
+    </div>
+
+    <div class="p-8 bg-base-300 rounded-xl">
+      <div class="text-2xl text-blue-500">ยอดขายรายวัน</div>
+      <div id="daily"></div>
+    </div>
+
+    <div class="p-8 bg-base-300 rounded-xl">
+      <div class="text-2xl text-blue-500">ประเภทลูกค้า</div>
+      <div id="customer"></div>
+    </div>
+
+  </div>
+
+
+  <div class="btn btn-circle btn-primary fixed bottom-4 right-4 md:bottom-8 md:right-8" onclick="selectMonth()">
+    <i class="fa-regular fa-calendar-days"></i>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-datalabels/2.0.0/chartjs-plugin-datalabels.min.js"></script>
+  <script src="./js/jquery-3.7.1.min.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/dashboard.js"></script>
+
+</body>
+</html>

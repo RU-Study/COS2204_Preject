@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+  <title>รายการขาย | ระบบจัดการร้านค้า</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.11/dist/full.min.css">
+  <link rel="stylesheet" href="./css/main.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <div id="navbar"></div>
+  
+  <div class="container 2xl mx-auto p-5 hidden" id="body">
+    <div class="overflow-auto w-full" style="height: calc(100vh - 150px);">
+      <table class="table table-zebra table-pin-rows table-pin-cols text-center w-full" style="min-width: 1740px;" id="order">
+        <thead>
+          <tr class="bg-zinc-950">
+            <td width="100px" rowspan="2">#</td>
+            <td width="250px" rowspan="2">ว/ด/ป</td>
+            <td colspan="3">พนักงาน</td>
+            <td colspan="5">เมนู</td>
+          </tr>
+          <tr class="bg-zinc-950">
+            <td width="180px">เลขประจำตัว</td>
+            <td width="250px" class="text-start">ชื่อ</td>
+            <td width="250px" class="text-start">นามสกุล</td>
+
+            <td width="200px" class="text-start">ชื่อเมนู</td>
+            <td width="150px" class="text-start">ตัวเลือก</td>
+            <td width="100px">จำนวน</td>
+            <td width="130px">ราคา/หน่วย</td>
+            <td width="130px">ราคารวม</td>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="./js/jquery-3.7.1.min.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/order.js"></script>
+
+</body>
+</html>

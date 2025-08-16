@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+  <title>ฟอร์มเพิ่มรายชื่อ | ระบบจัดการร้านค้า</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.11/dist/full.min.css">
+  <link rel="stylesheet" href="../css/main.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <div id="navbar"></div>
+  
+  <div class="flex items-center justify-center flex-col p-5 hidden" id="body">
+    <div class="max-w-md w-full">
+      <div class="text-3xl text-left text-blue-600" id="formHead">ฟอร์มเพิ่มพนักงาน</div>
+
+      <form id="employeeForm" class="mt-5 flex flex-col gap-4">
+        <div>
+          <label for="idCard" class="text-xl">เลขประจำตัว ปชช.</label>
+          <input 
+            type="text" 
+            class="mt-2 input input-bordered w-full" 
+            id="idCard" 
+            placeholder="เลขประจำตัว ปชช."
+            oninput="this.value = formatIdCard(this.value)"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div>
+          <label for="name" class="text-xl">ชื่อ</label>
+          <input 
+            type="text" 
+            class="mt-2 input input-bordered w-full" 
+            id="name" 
+            placeholder="ชื่อ"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+  
+        <div>
+          <label for="surname" class="text-xl">นามสกุล</label>
+          <input 
+            type="text" 
+            class="mt-2 input input-bordered w-full" 
+            id="surname" 
+            placeholder="นามสกุล"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div>
+          <label for="tel" class="text-xl">เบอร์โทร</label>
+          <input 
+            type="text" 
+            class="mt-2 input input-bordered w-full" 
+            id="tel" 
+            placeholder="เบอร์โทร"
+            oninput="this.value = formatTel(this.value)"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div>
+          <label for="bDay" class="text-xl">ว/ด/ป เกิด</label>
+          <input 
+            type="date" 
+            class="mt-2 input input-bordered w-full" 
+            id="bDay" 
+            placeholder="ว/ด/ป เกิด"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div>
+          <label for="salary" class="text-xl">เงินเดือน</label>
+          <input 
+            type="text" 
+            class="mt-2 input input-bordered w-full" 
+            id="salary" 
+            placeholder="เงินเดือน"
+            maxlength="6"
+            oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+  
+        <div>
+          <div for="role" class="text-xl">ตำแหน่ง</div>
+          
+          <div class="mt-2 grid grid-cols-2 md:grid-cols-3 gap-2" id="optRoles">
+            <label class="flex items-center gap-2">
+              <input 
+                type="radio" 
+                name="role" 
+                class="radio radio-primary"
+                checked="checked" 
+                value="พนักงาน" 
+              /> พนักงาน
+            </label>
+  
+          </div>
+        </div>
+  
+        <button class="mt-5 btn btn-primary" type="submit">บันทึก</button>
+        <p class="mt-2 text-red-500 text italic" id="errorText"></p>
+        
+      </form>
+    </div>
+  </div>
+  
+  <script src="../js/jquery-3.7.1.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/employees/form.js"></script>
+
+</body>
+</html>

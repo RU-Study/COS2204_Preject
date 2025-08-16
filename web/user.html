@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+  <title>เปลี่ยนรหัสผ่าน | ระบบจัดการร้านค้า</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.11/dist/full.min.css">
+  <link rel="stylesheet" href="./css/main.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <div class="flex items-center justify-center flex-col p-5 hidden" id="container">
+    <div class="max-w-md w-full">
+      <div class="text-3xl text-left text-blue-600">ฟอร์มเปลี่ยนรหัสผ่าน</div>
+
+      <form id="changePassword" class="mt-5 flex flex-col gap-4">
+        <div>
+          <label for="oldPassword" class="text-xl">รหัสผ่านเดิม</label>
+          <input 
+            type="password" 
+            class="mt-2 input input-bordered w-full" 
+            id="oldPassword" 
+            placeholder="รหัสผ่านเดิม" 
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div>
+          <label for="newPassword" class="text-xl">รหัสผ่านใหม่</label>
+          <input 
+            type="password" 
+            class="mt-2 input input-bordered w-full" 
+            id="newPassword" 
+            placeholder="รหัสผ่านใหม่"
+            oninput="validPassword(this.value)"
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <div class="validPassword ml-4">
+          <div class="flex items-center gap-2 text-red-500">
+            <i class="text-md w-5 fa-solid fa-xmark"></i>
+            <span class="text-md">:</span>
+            <div class="text-md">มีตัวอักษร</div>
+          </div>
+          
+          <div class="flex items-center gap-2 text-red-500">
+            <i class="text-md w-5 fa-solid fa-xmark"></i>
+            <span class="text-md">:</span>
+            <div class="text-md">มีตัวเลข</div>
+          </div>
+
+          <div class="flex items-center gap-2 text-red-500">
+            <i class="text-md w-5 fa-solid fa-xmark"></i>
+            <span class="text-md">:</span>
+            <div class="text-md">ความยาวมากกว่า 8 ตัว</div>
+          </div>
+        </div>
+
+        <div>
+          <label for="confirmPassword" class="text-xl">ยืนยันรหัสผ่าน</label>
+          <input 
+            type="password" 
+            class="mt-2 input input-bordered w-full" 
+            id="confirmPassword"
+            placeholder="ยืนยันรหัสผ่าน" 
+          />
+          <p class="mt-2 text-red-500 text italic"></p>
+        </div>
+
+        <button class="mt-5 btn btn-primary" type="submit">เปลี่ยนรหัสผ่าน</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="./js/jquery-3.7.1.min.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/user.js"></script>
+
+</body>
+
+</html>

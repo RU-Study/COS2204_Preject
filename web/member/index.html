@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
+  <title>รายชื่อสมาชิก | ระบบจัดการร้านค้า</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.11/dist/full.min.css">
+  <link rel="stylesheet" href="../css/main.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+  <div id="navbar"></div>
+  
+  <div class="flex items-center justify-center flex-col p-5 hidden" id="body">
+    
+    <div class="overflow-auto max-w-full w-fit" style="height: calc(100vh - 150px);">
+      <table class="table table-zebra table-pin-rows table-pin-cols text-center w-full" id="member" style="width: 1440px;">
+        <thead>
+          <tr class="bg-zinc-950">
+            <td width="250px">ว/ด/ป ที่สมัคร</td>
+            <th class="bg-zinc-950" width="210px">เลขบัตรปชช.</th>
+            <td width="250px" class="text-start">ชื่อ</td>
+            <td width="250px" class="text-start">นามสกุล</td>
+            <td width="170px">เบอร์โทร</td>
+            <td width="150px">คะแนน</td>
+            <td width="80px">แก้ไข</td>
+            <td width="80px">ลบ</td>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+  </div>
+  
+  <script src="../js/jquery-3.7.1.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/member/index.js"></script>
+
+</body>
+</html>
